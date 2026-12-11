@@ -1,7 +1,7 @@
 ---
 id: 000314
 title: Precise production-line test coverage
-status: proposal
+status: implemented
 created: 2026-09-22
 github_issue: 1109
 ---
