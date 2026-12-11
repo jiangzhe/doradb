@@ -1,7 +1,7 @@
 ---
 id: 000076
 title: Inline Caller-Owned Row-Page Create Redo Context
-status: proposal  # proposal | implemented | superseded
+status: implemented  # proposal | implemented | superseded
 created: 2026-03-18
 github_issue: 445
 ---

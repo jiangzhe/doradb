@@ -1,7 +1,7 @@
 ---
 id: 000215
 title: Add Bounded Index Row ID Stream
-status: proposal  # proposal | implemented | superseded
+status: implemented  # proposal | implemented | superseded
 created: 2026-07-08
 github_issue: 828
 ---
